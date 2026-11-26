@@ -1,1 +1,1 @@
-# mi-laboratorio-redes
+Bitácora de mi ruta: Linux → Redes (CCNA) → Cloud → Ciberseguridad
